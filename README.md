@@ -21,10 +21,9 @@ T42E shares practical, first-principles workflows, tutorials, and decision suppo
 
 | Section | Description |
 | :--- | :--- |
-| **How-To Guides** | Step-by-step IE methods: takt time, line balancing, work measurement, changeover reduction |
-| **Tools & Templates** | Links to runnable code and spreadsheets hosted in [`t42e-labs`](https://github.com/your-username/t42e-labs) |
-| **Concepts** | Short explainers on lean manufacturing, OEE, push vs. pull, and efficiency metrics |
-| **About & Citation** | Author info, usage terms, and citation format |
+| **How-To Articles** | Short and concise how-to recipes for specific engineering, mathematical, and data tasks. |
+| **Guides** | Medium-length explanations covering the theory, workflows, and computational thinking in industrial engineering. |
+| **Ressources** | Links to runnable code and spreadsheets hosted in [`t42e-labs`](https://github.com/your-username/t42e-labs)  |
 
 ---
 
