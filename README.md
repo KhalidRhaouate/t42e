@@ -8,6 +8,7 @@ Source repository for the **T42E (Tools For Efficient Engineering)** open-source
 * **License for code:** `MIT`
 
 Maintained by Khalid Rhaouate
+
 ---
 
 ## About the Hub
