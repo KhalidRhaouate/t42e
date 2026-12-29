@@ -19,7 +19,7 @@ T42E shares practical, first-principles workflows, tutorials, and decision suppo
 
 ## 📚 What's Inside
 
-| Section | Description |
+| Category | Description |
 | :--- | :--- |
 | **How-To Articles** | Short and concise how-to recipes for specific engineering, mathematical, and data tasks. |
 | **Guides** | Medium-length explanations covering the theory, workflows, and computational thinking in industrial engineering. |
