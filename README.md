@@ -28,3 +28,13 @@ T42E shares practical, first-principles workflows, tutorials, and decision suppo
 
 ---
 
+### 📝 Citation & Credit
+
+If you reference or adapt material from this hub or repository, please credit the hub/author and include a link to the specific article or repository page used.
+
+**Citation format:**
+```text
+Rhaouate, K. <Article/Resource Title>. T42E — Tools For Efficient Engineering. <Page URL> (Accessed: YYYY-MM-DD).
+```
+
+---
