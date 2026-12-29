@@ -11,7 +11,7 @@ Maintained by Khalid Rhaouate
 
 ---
 
-## About the Hub
+## ℹ️ About the Hub
 
 T42E shares practical, first-principles workflows, tutorials, and decision support guides focused on **industrial engineering, operations research, data analytics, and open-source software ecosystems**—helping engineers build transparent, vendor-independent tools.
 
