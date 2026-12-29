@@ -5,8 +5,9 @@ Source repository for the **T42E (Tools For Efficient Engineering)** open-source
 * **Live Website:** khalidrhaouate.github.io/t42e
 * **Companion Code & Templates:** [`t42e-labs`](https://github.com/KhalidRhaouate/t42e-labs)
 * **License for content:** Creative Commons Attribution-ShareAlike 4.0 (`CC BY-SA 4.0`)
-* **License for code:** Creative Commons Attribution-ShareAlike 4.0 (`CC BY-SA 4.0`)
+* **License for code:** The `MIT` License
 
+Maintained by Khalid Rhaouate
 ---
 
 ## About the Hub
