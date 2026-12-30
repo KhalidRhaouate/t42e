@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
+---
+site_name: T42E::Tools For Efficient Engineering
+site_url: https://khalidrhaouate.github.io/t42e/
+site_author: Khalid Rhaouate
+site_description: A practical knowledge hub bridging Industrial Engineering, Operations Research, Mathematical Modeling, and Open Source Implementation
+theme:
+  name: material
+  custom_dir: overrides
+  favicon: assets/images/fav.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: fontawesome/solid/tools
+    tag:
+      default: material/tag-outline
+      # tools
+      python: fontawesome/brands/python
+      cpp: material/language-cpp
+      sql: material/database
+      octave: material/matrix
+      markdown: material/language-markdown
+      calc: simple/googlesheets
+      base: material/database
+      # domains
+      writing: material/typewriter
+      optimization: material/chart-bell-curve-cumulative
+      simulation: material/dice-multiple
+      applied-math: material/calculator-variant-outline
+      lean-manufacturing: material/factory
+      six-sigma : material/chart-bar
+      logistics-scm: material/truck-delivery
+      design-thinking: material/lightbulb-on-outline
+      decision-support: material/sitemap
+      engineering: material/account-hard-hat
+  palette:
+    # Dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+      primary: green
+      accent: yellow
+    # Light mode
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+      primary: green
+      accent: deep orange
+  features:
+    - header.autohide
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - content.tabs.link
+    - navigation.top
+    - content.code.copy
+    - navigation.path
+    - announce.dismiss
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+plugins:
+  - search:
+      enabled: true
+  - tags
+markdown_extensions:
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - tables
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: math
+          class: arithmatex
+          format: !!python/object/apply:pymdownx.arithmatex.arithmatex_fenced_format
+            kwds:
+              mode: generic
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.keys
+  - md_in_html
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - footnotes
+  - abbr
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - T42E: index.md
+  - How-To: how-to/index.md
+  - Guides: guides/index.md
+  - Topics/Tools: tags.md
+  - About : about.md
+not_in_nav: |
+  /guides/*.md
+  !/guides/index.md
+  /how-to/*.md
+  !/how-to/index.md
+extra:
+  tags:
+      Python: python
+      C++: cpp
+      SQL: sql
+      Base: base
+      Octave: octave
+      Markdown: markdown
+      Calc: calc
+      Writing: writing
+      Optimization: optimization
+      Simulation: simulation
+      Applied Math: applied-math
+      Lean Manufacturing: lean-manufacturing
+      Six Sigma: six-sigma
+      Logistics & SCM: logistics-scm
+      Design Thinking: design-thinking
+      Decision Support: decision-support
+      Engineering: engineering
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/KhalidRhaouate
+    #- icon: fontawesome/brands/facebook
+     # link: https://facebook.com
+    #- icon: fontawesome/brands/linkedin
+    #  link: https://linkedin.com
+    #- icon: fontawesome/brands/youtube
+     # link: https://www.youtube.com
+copyright: > 
+    &copy; 2027 <a href="https://github.com/KhalidRhaouate"  target="_blank" rel="noopener">T42E - Khalid Rhaouate  |  Licences: Content >  CC BY-SA 4.0  &  Code >  MIT</a> 

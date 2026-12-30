@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block htmltitle %}
+  <title>T42E</title>
+{% endblock %}
+
+{% block announce %}
+  🚨  <strong>Coming Soon:</strong>  Install and Configure ReText
+  <!-- For Announcement Type: Coming Soon -->
+  <!-- 
+  🚨  <strong>Coming Soon :</strong> Markdown With ReText For Technical Writers & Engineers
+  -->
+  <!-- For Announcement Type: New -->
+  <!-- 
+  📢  <strong>New:</strong> Markdown With ReText For Technical Writers & Engineers ... <a href="https://example.com">Continue Reading ↗</a>
+  -->
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const searchInput = document.querySelector("[data-md-component=search] input");
+      if (searchInput) {
+        searchInput.placeholder = "How-to, Guides, ...";
+      }
+    });
+  </script>
+{% endblock %}

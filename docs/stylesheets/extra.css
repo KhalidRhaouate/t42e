@@ -1,0 +1,329 @@
+@import url('https://googleapis.com');
+
+/* Base Card Styling (Applies to both Light & Dark modes) */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li,
+.md-typeset .grid > .card {
+  border: 1.5px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid var(--md-primary-fg-color); /* Green accent bar on left */
+  border-radius: 10px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover Effect: Lifts card & highlights border with your Accent Color */
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover,
+.md-typeset .grid > .card:hover {
+  transform: translateY(-3px);
+  border-color: var(--md-accent-fg-color);
+  border-left-color: var(--md-accent-fg-color);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Dark Mode Specifics (Green + Yellow Theme) */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li {
+  background-color: rgba(46, 125, 50, 0.08); /* Subtle green tint */
+  border-color: rgba(76, 175, 80, 0.3);
+  border-left: 4px solid #4caf50; /* Crisp green left border */
+}
+
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover {
+  background-color: rgba(255, 235, 59, 0.06); /* Subtle yellow glow on hover */
+  border-color: #ffeb3b; /* Yellow border on hover */
+  box-shadow: 0 6px 20px rgba(255, 235, 59, 0.12);
+}
+
+/* Icon Color Inside Cards */
+.md-typeset .grid.cards > ul > li .lg {
+  color: var(--md-primary-fg-color);
+  transition: color 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover .lg {
+  color: var(--md-accent-fg-color);
+}
+
+/* Card Title Color (Matches Primary Green by default) */
+.md-typeset .grid.cards > ul > li > p:first-child strong,
+.md-typeset .grid.cards > ol > li > p:first-child strong {
+  color: var(--md-primary-fg-color);
+  transition: color 0.2s ease;
+}
+
+/* Card Title Hover Effect (Changes to Accent Color to match the icon) */
+.md-typeset .grid.cards > ul > li:hover > p:first-child strong,
+.md-typeset .grid.cards > ol > li:hover > p:first-child strong {
+  color: var(--md-accent-fg-color);
+}
+
+/* Dark Mode Card Title & Icon Hover Effect */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover .lg,
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover > p:first-child strong,
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ol > li:hover > p:first-child strong {
+  color: #ffeb3b;
+}
+
+/* Base Tag Badge Styling (Light & Dark Modes) */
+.md-typeset .md-tag {
+  background-color: rgba(46, 125, 50, 0.12); /* Subtle green tint */
+  color: var(--md-primary-fg-color);
+  border: 1px solid rgba(46, 125, 50, 0.35);
+  border-radius: 6px;
+  font-family: var(--md-code-font); /* Matches JetBrains Mono */
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.25em 0.65em;
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect: Highlights with your Accent Color */
+.md-typeset a.md-tag:hover,
+.md-typeset .md-tag:hover {
+  background-color: var(--md-accent-fg-color);
+  color: var(--md-accent-bg-color);
+  border-color: var(--md-accent-fg-color);
+  transform: translateY(-1px);
+}
+
+/* Dark Mode Specifics (Slate + Green/Yellow Theme) */
+[data-md-color-scheme="slate"] .md-typeset .md-tag {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: #81c784; /* Soft readable green text on dark background */
+  border-color: rgba(76, 175, 80, 0.45);
+}
+
+[data-md-color-scheme="slate"] .md-typeset a.md-tag:hover,
+[data-md-color-scheme="slate"] .md-typeset .md-tag:hover {
+  background-color: #ffeb3b; /* Bright yellow badge on hover */
+  color: #1b1b1b;            /* High-contrast dark text on yellow */
+  border-color: #ffeb3b;
+  box-shadow: 0 2px 10px rgba(255, 235, 59, 0.25);
+}
+
+/* Tag Icon Alignment & Color Inheritance */
+.md-typeset .md-tag::before {
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.35em;
+  vertical-align: -0.15em;
+  background-color: currentColor; /* Automatically matches green text & turns dark on yellow hover */
+}
+
+/* Handwritten Centered Page Title */
+.md-typeset h1.handwritten-title {
+  text-align: center;
+  font-family: 'Architects Daughter', cursive;
+  font-size: 3em;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: var(--md-primary-fg-color);
+  margin-bottom: 0.6em;
+}
+
+/* Dark Mode Specific Title Color */
+[data-md-color-scheme="slate"] .md-typeset h1.handwritten-title {
+  color: #81c784;
+}
+
+/* Keep theme colors when title text is wrapped inside <a> */
+.md-typeset h1.handwritten-title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1.handwritten-title a:hover {
+  color: #ffeb3b;
+}
+
+/* Torn Notebook Paper Wrapper (Handles Shadow) */
+.md-typeset .notebook-wrapper {
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.5));
+  margin-bottom: 2rem;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.md-typeset .notebook-wrapper:hover {
+  transform: translateY(-2px) rotate(-0.3deg); /* Subtle realistic paper tilt on hover */
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.18));
+}
+
+/* Torn Notebook Paper Banner (Light Mode) */
+.md-typeset .notebook-banner {
+  position: relative;
+  padding: 2rem 2.2rem 2rem 3.5rem;
+  border: none !important;        /* Removes inherited card borders */
+  border-radius: 0 !important; /* Removes rounded corners */
+
+  /* Irregular Torn Paper Edges (Top & Bottom Jagged Rip + Rough Sides) */
+  clip-path: polygon(
+    0% 4%, 3% 0%, 7% 5%, 11% 1%, 15% 4%, 19% 0%, 24% 3%, 28% 0%, 33% 4%, 
+    38% 1%, 42% 4%, 47% 0%, 52% 3%, 56% 0%, 61% 4%, 66% 1%, 71% 4%, 
+    75% 0%, 80% 3%, 85% 0%, 89% 4%, 94% 1%, 98% 4%, 100% 2%,
+    99.5% 25%, 100% 50%, 99.4% 75%, 100% 96%,
+    97% 100%, 93% 96%, 88% 99%, 84% 95%, 79% 100%, 74% 96%, 69% 99%, 
+    65% 95%, 60% 100%, 55% 96%, 50% 99%, 45% 95%, 40% 100%, 35% 96%, 
+    30% 99%, 25% 95%, 20% 100%, 16% 96%, 11% 99%, 6% 95%, 2% 100%, 0% 96%,
+    0.5% 75%, 0% 50%, 0.6% 25%
+  );
+
+  /* Ruled College Paper Background (Light Mode) */
+  background-color: #fcfcf7;
+  background-image:
+    /* Vertical red margin line */
+    linear-gradient(90deg, transparent 2.4rem, rgba(229, 57, 53, 0.35) 2.4rem, rgba(229, 57, 53, 0.35) 2.5rem, transparent 2.5rem),
+    /* Horizontal ruled lines */
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 1.7rem,
+      rgba(33, 150, 243, 0.22) 1.7rem,
+      rgba(33, 150, 243, 0.22) 1.75rem
+    );
+}
+
+/* Remove extra margins on the H1 inside the banner */
+.md-typeset .notebook-banner h1.handwritten-title {
+  margin: 0 !important;
+  line-height: 1.4;
+}
+
+/* Dark Mode: Torn Dark Engineering Notepad */
+[data-md-color-scheme="slate"] .md-typeset .notebook-wrapper {
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+}
+
+[data-md-color-scheme="slate"] .md-typeset .notebook-banner {
+  background-color: #1a211d;
+  background-image:
+    /* Subtle yellow vertical margin line */
+    linear-gradient(90deg, transparent 2.4rem, rgba(255, 235, 59, 0.25) 2.4rem, rgba(255, 235, 59, 0.25) 2.5rem, transparent 2.5rem),
+    /* Subtle green horizontal ruled lines */
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 1.7rem,
+      rgba(129, 199, 132, 0.14) 1.7rem,
+      rgba(129, 199, 132, 0.14) 1.75rem
+    );
+}
+
+/* Custom TL;DR Admonition (Matches Card Theme) */
+
+/* Register the Material Clock-Fast SVG Icon */
+:root {
+  --md-admonition-icon--tldr: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 4a8 8 0 0 1 8 8 8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8m0 2a6 6 0 0 0-6 6 6 6 0 0 0 6 6 6 6 0 0 0 6-6 6 6 0 0 0-6-6m-1 2h1.5v3.78l2.33 2.33-1.06 1.06L14 12.4V8M2 18v-2h7v2H2m0-5v-2h5v2H2m0-5V6h7v2H2Z"/></svg>');
+}
+
+/* Base Container (Light & Dark Modes) */
+.md-typeset .admonition.tldr,
+.md-typeset details.tldr {
+  border: 1.5px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid var(--md-primary-fg-color);
+  border-radius: 10px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* Hover Effect (Matches your Cards) */
+.md-typeset .admonition.tldr:hover,
+.md-typeset details.tldr:hover {
+  transform: translateY(-3px);
+  border-color: var(--md-accent-fg-color);
+  border-left-color: var(--md-accent-fg-color);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Title Bar Styling (Light Mode) */
+.md-typeset .tldr > .admonition-title,
+.md-typeset .tldr > summary {
+  background-color: rgba(46, 125, 50, 0.10);
+  color: var(--md-primary-fg-color);
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Icon Styling & Color */
+.md-typeset .tldr > .admonition-title::before,
+.md-typeset .tldr > summary::before {
+  background-color: var(--md-primary-fg-color);
+  -webkit-mask-image: var(--md-admonition-icon--tldr);
+          mask-image: var(--md-admonition-icon--tldr);
+  transition: background-color 0.2s ease;
+}
+
+/* Title & Icon Hover Color (Light Mode) */
+.md-typeset .admonition.tldr:hover > .admonition-title,
+.md-typeset .admonition.tldr:hover > summary {
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .admonition.tldr:hover > .admonition-title::before,
+.md-typeset .admonition.tldr:hover > summary::before {
+  background-color: var(--md-accent-fg-color);
+}
+
+/* Dark Mode Specifics (Slate + Green/Yellow) */
+[data-md-color-scheme="slate"] .md-typeset .admonition.tldr,
+[data-md-color-scheme="slate"] .md-typeset details.tldr {
+  background-color: rgba(46, 125, 50, 0.08);
+  border-color: rgba(76, 175, 80, 0.3);
+  border-left: 4px solid #4caf50;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .tldr > .admonition-title,
+[data-md-color-scheme="slate"] .md-typeset .tldr > summary {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: #81c784;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .tldr > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .tldr > summary::before {
+  background-color: #4caf50;
+}
+
+/* Dark Mode Hover (Yellow Glow & Accent) */
+[data-md-color-scheme="slate"] .md-typeset .admonition.tldr:hover,
+[data-md-color-scheme="slate"] .md-typeset details.tldr:hover {
+  background-color: rgba(255, 235, 59, 0.06);
+  border-color: #ffeb3b;
+  border-left-color: #ffeb3b;
+  box-shadow: 0 6px 20px rgba(255, 235, 59, 0.12);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition.tldr:hover > .admonition-title,
+[data-md-color-scheme="slate"] .md-typeset .admonition.tldr:hover > summary {
+  background-color: rgba(255, 235, 59, 0.12);
+  color: #ffeb3b;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition.tldr:hover > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .admonition.tldr:hover > summary::before {
+  background-color: #ffeb3b;
+}
+/* Keep primary buttons from changing color after being visited */
+.md-typeset .md-button--primary:visited {
+  background-color: var(--md-primary-fg-color);
+  border-color: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+/* Keep the hover/focus effect working normally */
+.md-typeset .md-button--primary:visited:hover,
+.md-typeset .md-button--primary:visited:focus {
+  background-color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-bg-color);
+}
+
+
+
+/* Make every grid card a flex column */
+.md-typeset .grid.cards > ul > li {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push the last element ("In Progress ..." or link) to the bottom */
+.md-typeset .grid.cards > ul > li > p:last-child {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
