@@ -7,7 +7,7 @@ Source repository for the **T42E (Tools For Efficient Engineering)** open-source
 * **License for content:** `CC BY-SA 4.0`
 * **License for code:** `MIT`
 
-Maintained by Khalid Rhaouate
+Created by Khalid Rhaouate
 
 ---
 
