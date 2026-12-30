@@ -13,7 +13,7 @@ Created by Khalid Rhaouate
 
 ## ℹ️ About the Hub
 
-T42E shares practical, first-principles workflows, tutorials, and decision support guides focused on **industrial engineering, operations research, data analytics, and open-source software ecosystems**—helping engineers build transparent, vendor-independent tools.
+T42E shares practical, first-principles workflows, tutorials, and decision support guides focused on **industrial engineering, operations research, data analytics, and open-source software ecosystems** helping engineers build efficient, transparent and vendor-independent tools.
 
 ---
 
@@ -23,7 +23,7 @@ T42E shares practical, first-principles workflows, tutorials, and decision suppo
 | :--- | :--- |
 | **How-To Articles** | Short and concise how-to recipes for specific engineering, mathematical, and data tasks. |
 | **Guides** | Medium-length explanations covering the theory, workflows, and computational thinking in industrial engineering. |
-| **Ressources** | Links to runnable code and spreadsheets hosted in [`t42e-labs`](https://github.com/your-username/t42e-labs)  |
+| **Ressources** | Links to runnable code/script, databases and spreadsheets hosted in [`t42e-labs`](https://github.com/your-username/t42e-labs)  |
 
 ---
 
@@ -42,7 +42,7 @@ Rhaouate, K. <Article/Resource Title>. T42E — Tools For Efficient Engineering.
 
 If this knowledge hub saves you time on the shop floor or in your projects:
 
-⭐ Star this repository — helps other engineers discover T42E
+⭐ Star this repository - helps other engineers discover T42E
 
 🔗 Share the live hub with your team
 
