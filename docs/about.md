@@ -43,12 +43,12 @@ If you reference or adapt material from this hub, please credit the hub/author a
 Rhaouate, K. <Article/Ressource Title>. T42E — Tools For Efficient Engineering. <Page URL> (Accessed: YYYY-MM-DD).
 ```
 
-If you find this hub useful, feel free to [:octicons-star-fill-16: star the repository on GitHub](https://github.com/YOUR_USER/YOUR_REPO) to bookmark it and support the project.
+If you find this hub useful, feel free to [:octicons-star-fill-16: star the repository on GitHub](https://github.com/KhalidRhaouate/t42e) to bookmark it and support the project.
 
 
 **:fontawesome-solid-chain: Connect & Contribute**{style="color: #4caf50"}
 
--   [GitHub Repository](https://github.com/YOUR_USER/YOUR_REPO) — View source code and report issues.
+-   [GitHub Repository](https://github.com/KhalidRhaouate/t42e) — View source code and report issues.
 
 <!-- TODO: Add Contact, LinkedIn, and Request Topic links when ready -->
 
